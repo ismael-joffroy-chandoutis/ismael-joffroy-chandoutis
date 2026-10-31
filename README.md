@@ -61,6 +61,7 @@ Writing from inside an AI-native practice. The reference versions live on [my si
 - [souverainete-numerique-critique](https://github.com/ismael-joffroy-chandoutis/souverainete-numerique-critique): a critique of the concept of digital sovereignty, and the lexicons that could replace it
 - [deep-research](https://github.com/ismael-joffroy-chandoutis/deep-research): research notes from a filmmaker working with computational instruments
 - [risque-catastrophique-2026](https://github.com/ismael-joffroy-chandoutis/risque-catastrophique-2026): what can be known about a catastrophe before it happens, its shape and not its date
+- [online-influence-campaigns-2014-2026](https://github.com/ismael-joffroy-chandoutis/online-influence-campaigns-2014-2026): swarms, farms and armies, a sourced history of online influence campaigns from Gamergate to the 2026 mission channels
 
 ### Agentic systems, beyond cinema
 

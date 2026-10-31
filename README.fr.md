@@ -61,6 +61,7 @@ Comment la pratique fonctionne réellement : configurations, comparatifs, métho
 - [souverainete-numerique-critique](https://github.com/ismael-joffroy-chandoutis/souverainete-numerique-critique) : critique du concept de souveraineté numérique, et les lexiques qui pourraient le remplacer
 - [deep-research](https://github.com/ismael-joffroy-chandoutis/deep-research) : notes de recherche d'un cinéaste travaillant avec des instruments computationnels
 - [risque-catastrophique-2026](https://github.com/ismael-joffroy-chandoutis/risque-catastrophique-2026) : ce qu'on peut savoir d'une catastrophe avant qu'elle arrive, sa forme et non sa date
+- [online-influence-campaigns-2014-2026](https://github.com/ismael-joffroy-chandoutis/online-influence-campaigns-2014-2026) : essaims, fermes et armées, une histoire sourcée des campagnes d'influence en ligne, de Gamergate aux canaux à missions de 2026
 
 ### Systèmes agentiques, au-delà du cinéma
 
