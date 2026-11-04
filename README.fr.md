@@ -67,6 +67,7 @@ Comment la pratique fonctionne réellement : configurations, comparatifs, métho
 
 Mon studio fonctionne comme un système agentique : une flotte de cinq machines sous une mémoire unique, des équipes d'agents autonomes, des dispositifs de vérification, des chaînes de reporting. Je l'assemble moi-même, et les mêmes systèmes s'appliquent aux organisations. Travaux publics choisis :
 
+- [inboxt](https://github.com/ismael-joffroy-chandoutis/inboxt) : une boîte de réception d'une page, remplie par un agent et tranchée par un humain ; chaque réponse rédigée, rien ne part sans un go
 - [ai-agentic-methods](https://github.com/ismael-joffroy-chandoutis/ai-agentic-methods) : méthodes agentiques réutilisables, et neuf leçons tirées de la mise en production d'un service documentaire conduit par des agents : backtest à l'aveugle contre une relecture humaine, ancrage des sources, boucle de correction transparente, agnosticisme moteur
 - [decentralized-compute-sota](https://github.com/ismael-joffroy-chandoutis/decentralized-compute-sota) : état de l'art vérifié du calcul IA décentralisé
 - [autonomie-llm-local-2026](https://github.com/ismael-joffroy-chandoutis/autonomie-llm-local-2026) : matériel LLM local souverain, à partir de la bande passante mémoire
