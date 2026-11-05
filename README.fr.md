@@ -69,6 +69,8 @@ Mon studio fonctionne comme un système agentique : une flotte de cinq machines 
 
 - [inboxt](https://github.com/ismael-joffroy-chandoutis/inboxt) : une boîte de réception d'une page, remplie par un agent et tranchée par un humain ; chaque réponse rédigée, rien ne part sans un go
 - [claude-code-in-practice](https://github.com/ismael-joffroy-chandoutis/claude-code-in-practice) : la méthode derrière le volume, mesurée mois par mois : sessions avec et sans humain, sous-agents, barrière d'envoi, passage des permissions contournées au mode auto
+- [local-voice-agent](https://github.com/ismael-joffroy-chandoutis/local-voice-agent) : un pipeline vocal entièrement local sur une RTX 5090, et un agent qui appelle sans jamais composer de numéro sans un go humain
+- [portable-skills](https://github.com/ismael-joffroy-chandoutis/portable-skills) : les mêmes skills Claude Code hors ligne sur un modèle local et dans les autres harness d'agents
 - [ai-agentic-methods](https://github.com/ismael-joffroy-chandoutis/ai-agentic-methods) : méthodes agentiques réutilisables, et neuf leçons tirées de la mise en production d'un service documentaire conduit par des agents : backtest à l'aveugle contre une relecture humaine, ancrage des sources, boucle de correction transparente, agnosticisme moteur
 - [decentralized-compute-sota](https://github.com/ismael-joffroy-chandoutis/decentralized-compute-sota) : état de l'art vérifié du calcul IA décentralisé
 - [autonomie-llm-local-2026](https://github.com/ismael-joffroy-chandoutis/autonomie-llm-local-2026) : matériel LLM local souverain, à partir de la bande passante mémoire
