@@ -62,6 +62,7 @@ Writing from inside an AI-native practice. The reference versions live on [my si
 - [deep-research](https://github.com/ismael-joffroy-chandoutis/deep-research): research notes from a filmmaker working with computational instruments
 - [risque-catastrophique-2026](https://github.com/ismael-joffroy-chandoutis/risque-catastrophique-2026): what can be known about a catastrophe before it happens, its shape and not its date
 - [online-influence-campaigns-2014-2026](https://github.com/ismael-joffroy-chandoutis/online-influence-campaigns-2014-2026): swarms, farms and armies, a sourced history of online influence campaigns from Gamergate to the 2026 mission channels
+- [histoire-machinima](https://github.com/ismael-joffroy-chandoutis/histoire-machinima): a sourced history of machinima, art games and virtual photography, from Quake to GTA VI, with a 54-entry timeline and an index of the Game Scenes archive (2005-2026)
 
 ### Agentic systems, beyond cinema
 
