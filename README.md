@@ -46,6 +46,7 @@ How the practice actually works: configs, benchmarks, methods, documented from t
 
 - [ai-cinema-method](https://github.com/ismael-joffroy-chandoutis/ai-cinema-method): AI as artistic method
 - [agentic-cli-filmmaker](https://github.com/ismael-joffroy-chandoutis/agentic-cli-filmmaker): how a filmmaker runs an agentic CLI daily
+- [genai-atlas-2026](https://github.com/ismael-joffroy-chandoutis/genai-atlas-2026): generative video, image and audio models compared, with guides on film looks and on matching hybrid footage
 - [open-source-cinema](https://github.com/ismael-joffroy-chandoutis/open-source-cinema): RAW filmmaking with hacked cameras and open hardware
 - [stegg-lab](https://github.com/ismael-joffroy-chandoutis/stegg-lab): steganography and media provenance for post-deepfake documentary
 
