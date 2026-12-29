@@ -47,7 +47,7 @@ Comment la pratique fonctionne réellement : configurations, comparatifs, métho
 - [ai-cinema-method](https://github.com/ismael-joffroy-chandoutis/ai-cinema-method) : l'IA comme méthode artistique
 - [agentic-cli-filmmaker](https://github.com/ismael-joffroy-chandoutis/agentic-cli-filmmaker) : l'usage quotidien d'un CLI agentique par un cinéaste
 - [genai-atlas-2026](https://github.com/ismael-joffroy-chandoutis/genai-atlas-2026) : modèles génératifs vidéo, image et son comparés, avec des guides sur les looks de pellicule et le raccord d'images hybrides
-- [robotics-atlas-2026](https://github.com/ismael-joffroy-chandoutis/robotics-atlas-2026) : ce que les robots font vraiment fin 2026, les promesses passées et ce qui peut arriver d'ici 2027, 2030 et 2035, avec 573 faits sourcés et une [page interactive](https://ismael-joffroy-chandoutis.github.io/robotics-atlas-2026/?lang=fr)
+- [robotics-atlas-2026](https://github.com/ismael-joffroy-chandoutis/robotics-atlas-2026) : ce que les robots font vraiment fin 2026, les promesses passées et ce qui peut arriver d'ici 2027, 2030 et 2035, avec 575 faits sourcés et une [page interactive](https://ismael-joffroy-chandoutis.github.io/robotics-atlas-2026/?lang=fr)
 - [open-source-cinema](https://github.com/ismael-joffroy-chandoutis/open-source-cinema) : filmer en RAW avec des caméras débridées et du matériel ouvert
 - [stegg-lab](https://github.com/ismael-joffroy-chandoutis/stegg-lab) : stéganographie et provenance des médias pour le documentaire post-deepfake
 
