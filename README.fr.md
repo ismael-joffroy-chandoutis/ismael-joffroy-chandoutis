@@ -62,6 +62,7 @@ Comment la pratique fonctionne réellement : configurations, comparatifs, métho
 - [souverainete-numerique-critique](https://github.com/ismael-joffroy-chandoutis/souverainete-numerique-critique) : critique du concept de souveraineté numérique, et les lexiques qui pourraient le remplacer
 - [deep-research](https://github.com/ismael-joffroy-chandoutis/deep-research) : notes de recherche d'un cinéaste travaillant avec des instruments computationnels
 - [risque-catastrophique-2026](https://github.com/ismael-joffroy-chandoutis/risque-catastrophique-2026) : ce qu'on peut savoir d'une catastrophe avant qu'elle arrive, sa forme et non sa date
+- [frominside-interviews-analysis-2026](https://github.com/ismael-joffroy-chandoutis/frominside-interviews-analysis-2026) : treize entretiens filmés de salariés des laboratoires d'IA sur les dangers de ce qu'ils construisent, vérifiés minute par minute et mis à côté de leurs dirigeants et de leurs critiques
 - [online-influence-campaigns-2014-2026](https://github.com/ismael-joffroy-chandoutis/online-influence-campaigns-2014-2026) : essaims, fermes et armées, une histoire sourcée des campagnes d'influence en ligne, de Gamergate aux canaux à missions de 2026
 - [histoire-machinima](https://github.com/ismael-joffroy-chandoutis/histoire-machinima) : une histoire sourcée du machinima, de l'art game et de la photographie virtuelle, de Quake à GTA VI, avec une chronologie de 54 jalons et un index des archives de Game Scenes (2005-2026)
 
